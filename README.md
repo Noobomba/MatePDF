@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="resources/banner1.png" width="100%" alt="MatePDF Banner">
+</p>
+
 # MatePDF
 
 MatePDF is a modern PDF reader for Android, built with Kotlin and Jetpack Compose. Its interface follows Google Material Design 3 and supports light, dark, and system themes, with Dynamic Color on supported devices.
@@ -5,7 +9,6 @@ MatePDF is a modern PDF reader for Android, built with Kotlin and Jetpack Compos
 ## Features
 
 - Open and import PDF files using Android's document picker.
-- Browse documents available through folders the user has granted access to.
 - Keep a persistent recent documents list and favorites.
 - Search and sort documents by name, recent activity, modification time, and file size.
 - Read PDFs with page navigation, pinch-to-zoom, page rotation, and a page thumbnail picker.
@@ -26,7 +29,6 @@ PDF annotation/editing and camera-based document scanning are not currently impl
 ## Requirements
 
 - Android 7.0 (API 24) or later
-- Android Studio with a compatible Android SDK (the project is configured with compile SDK 37)
 
 ## Build
 
