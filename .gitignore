@@ -1,0 +1,30 @@
+# Gradle and Android build output
+.gradle/
+**/build/
+app/release/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local Android Studio and IDE state
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# Signing credentials and private keys
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.key
+keystore.properties
+signing.properties
+
+# Local secrets and credentials
+.env
+.env.*
+secrets.properties
+credentials.json
+service-account*.json
+google-services.json
