@@ -10,7 +10,6 @@ MatePDF is a modern PDF reader for Android, built with Kotlin and Jetpack Compos
 - Search and sort documents by name, recent activity, modification time, and file size.
 - Read PDFs with page navigation, pinch-to-zoom, page rotation, and a page thumbnail picker.
 - Share PDFs and use provider-supported file actions such as rename and delete.
-- Create a basic text-based PDF document.
 - Use the app in English or Turkish.
 
 PDF annotation/editing and camera-based document scanning are not currently implemented.
